@@ -1,0 +1,48 @@
+# Budget icons
+
+One PNG per budget line in this folder. Use these file names (square, about 128-512 px).
+
+- `rent.png`
+- `utilities.png`
+- `electricity.png`
+- `internet.png`
+- `phones.png`
+- `transport.png`
+- `school.png`
+- `bike-loan.png`
+- `kindergarten.png`
+- `groceries.png`
+- `toiletries-detergents.png`
+- `home-goods.png`
+- `cat.png`
+- `clothes-1.png`
+- `clothes-2.png`
+- `clothes-3.png`
+- `clothes-4.png`
+- `toys.png`
+- `cosmetics.png`
+- `lunch.png`
+- `coffee-breakfast.png`
+- `entertainment.png`
+- `subscriptions.png`
+- `books.png`
+- `fuel.png`
+- `parking.png`
+- `car-wash.png`
+- `doctors.png`
+- `medicine.png`
+- `therapy.png`
+- `yoga.png`
+- `gym.png`
+- `education.png`
+- `cleaning.png`
+- `haircuts.png`
+- `personal-care.png`
+- `charity.png`
+- `gifts.png`
+- `large-purchases.png`
+- `travel.png`
+- `car-service.png`
+- `bikes.png`
+- `other-expenses.png`
+- `savings.png`
