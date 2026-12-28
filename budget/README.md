@@ -1,6 +1,8 @@
 # Budget icons
 
-One PNG per budget line in this folder. Use these file names (square, about 128-512 px).
+One PNG per budget line: a 666x666 canvas with the drawing fitted into the middle 512x512.
+
+Icons by [OpenMoji](https://openmoji.org/), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped and resized from the originals.
 
 - `rent.png`
 - `utilities.png`
@@ -11,6 +13,7 @@ One PNG per budget line in this folder. Use these file names (square, about 128-
 - `school.png`
 - `bike-loan.png`
 - `kindergarten.png`
+- `stroller-loan.png`
 - `groceries.png`
 - `toiletries-detergents.png`
 - `home-goods.png`
@@ -29,11 +32,14 @@ One PNG per budget line in this folder. Use these file names (square, about 128-
 - `fuel.png`
 - `parking.png`
 - `car-wash.png`
+- `car-service.png`
 - `doctors.png`
 - `medicine.png`
 - `therapy.png`
 - `yoga.png`
 - `gym.png`
+- `karate.png`
+- `swimming-pool.png`
 - `education.png`
 - `cleaning.png`
 - `haircuts.png`
@@ -42,7 +48,6 @@ One PNG per budget line in this folder. Use these file names (square, about 128-
 - `gifts.png`
 - `large-purchases.png`
 - `travel.png`
-- `car-service.png`
 - `bikes.png`
 - `other-expenses.png`
 - `savings.png`
