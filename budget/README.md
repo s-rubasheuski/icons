@@ -2,7 +2,7 @@
 
 One PNG per budget line: a 666x666 canvas with the drawing fitted into the middle 512x512.
 
-Icons by [OpenMoji](https://openmoji.org/), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped and resized from the originals.
+Icons by [OpenMoji](https://openmoji.org/), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped, resized and in places recolored from the originals.
 
 - `rent.png`
 - `utilities.png`
